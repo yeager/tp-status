@@ -9,3 +9,7 @@ dependencies = ["PyGObject>=3.42"]
 
 [project.scripts]
 tp-status = "tp_status.app:main"
+
+[tool.setuptools.data-files]
+"share/icons/hicolor/scalable/apps" = ["data/icons/se.danielnylander.tp-status.svg"]
+"share/applications" = ["data/se.danielnylander.tp-status.desktop"]
